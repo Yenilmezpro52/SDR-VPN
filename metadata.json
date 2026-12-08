@@ -1,0 +1,6 @@
+{
+  "name": "SDR VPN",
+  "description": "Hızlı, sınırsız bant genişliğine sahip, reklamsız ve kayıt tutmayan VPN uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
